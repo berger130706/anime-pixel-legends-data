@@ -1,0 +1,16 @@
+{
+  "updated": "2026-12-10",
+  "patch": "UPD 3.2",
+  "source": "https://animepixellegends.com/game-passes",
+  "active_total_robux": 1243,
+  "passes": [
+    { "name": "2x Speed", "robux": 149, "tier": "S", "status": "active", "caveat": "Does not work in Raids" },
+    { "name": "VIP", "robux": 199, "tier": "S", "status": "active", "caveat": "+25% combat Gems + daily Gems; no private server" },
+    { "name": "2x Drops", "robux": 399, "tier": "A", "status": "active", "caveat": "Best saved for Nightmare/Abyss Raids & Secret Bosses" },
+    { "name": "Instant Crest Roll", "robux": 99, "tier": "B", "status": "active", "caveat": "Bulk roll + keep best Crest" },
+    { "name": "Bigger Bag", "robux": 149, "tier": "B", "status": "active", "caveat": "+250 gear slots (500 total cap)" },
+    { "name": "More Pet Storage", "robux": 149, "tier": "C", "status": "active", "caveat": "+100 pet slots (200 total cap)" },
+    { "name": "Skip Summon Animation", "robux": 99, "tier": "C", "status": "active", "caveat": "Mythic summon animations still play" },
+    { "name": "Hatch All", "robux": null, "tier": "N/A", "status": "off-sale", "caveat": "Removed from in-game shop; return date undisclosed" }
+  ]
+}

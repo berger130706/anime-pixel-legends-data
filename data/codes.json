@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-10",
+  "patch": "UPD 3.2",
+  "source": "https://animepixellegends.com/codes",
+  "totals": {
+    "gems": 1600000,
+    "ore": 350000,
+    "crest_tokens": 4050
+  },
+  "active": [
+    { "code": "310KCCU", "gems": 450000, "ore": 100000, "crest_tokens": 1500, "min_level": 55 },
+    { "code": "200KCCU", "gems": 150000, "ore": 50000, "crest_tokens": 500, "min_level": 50 },
+    { "code": "150KCCU", "gems": 300000, "ore": 50000, "crest_tokens": 500, "min_level": 50 },
+    { "code": "100KCCU", "gems": 300000, "ore": 50000, "crest_tokens": 500, "min_level": 40 },
+    { "code": "50KCCU", "gems": 200000, "ore": 50000, "crest_tokens": 500, "min_level": 30 },
+    { "code": "60KCCU", "gems": 100000, "ore": 30000, "crest_tokens": 150, "min_level": 15 },
+    { "code": "40KCCU", "gems": 100000, "ore": 20000, "crest_tokens": 400, "min_level": null }
+  ],
+  "expired": [
+    "30KCCU", "20KCCU", "THANKYOUCCU!", "JUSTICEFORCRYUX!", "MAINT",
+    "Sorryreset!", "UPDATE3!", "THANKS1K", "QOLUPDATE", "SORRY4BUGS",
+    "THANKYOU1", "UPDATE2", "RELEASE", "PIXELLEGENDS", "THANK YOU"
+  ]
+}

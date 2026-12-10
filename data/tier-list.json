@@ -1,0 +1,916 @@
+{
+  "updated": "2026-12-04",
+  "patch": "UPD 3.2",
+  "heroes": [
+    {
+      "n": "Soul King",
+      "t": "S",
+      "r": "Divine",
+      "ro": "DPS · Ranged",
+      "e": "Light",
+      "m": "Team Time Stop Skill / +35% vs Boss/Elite"
+    },
+    {
+      "n": "Absolute Despair",
+      "t": "S",
+      "r": "Secret",
+      "ro": "DPS · Ranged",
+      "e": "Light",
+      "m": "Wave start Despair: enemies -20% damage, no energy / 30% dodge with counters"
+    },
+    {
+      "n": "Crimson Lioness",
+      "t": "S",
+      "r": "Secret",
+      "ro": "DPS · Fighter",
+      "e": "Fire",
+      "m": "AoE Burn Skill / +30% vs Boss"
+    },
+    {
+      "n": "Final Moon Fang",
+      "t": "S",
+      "r": "Secret",
+      "ro": "DPS · Fighter",
+      "e": "Dark",
+      "m": "blocks enemy healing / Splash basic hits"
+    },
+    {
+      "n": "Number One Hero",
+      "t": "S",
+      "r": "Secret",
+      "ro": "DPS · Fighter",
+      "e": "Light",
+      "m": "AoE Stun Skill / double first hit each wave"
+    },
+    {
+      "n": "Ashen Knight Commander",
+      "t": "S",
+      "r": "Mythic",
+      "ro": "DPS · Fighter",
+      "e": "Light",
+      "m": "Single-target Stun Skill for Boss / 20% crit & dodge",
+      "a": "Knight of the Severed Universe",
+      "at": "S"
+    },
+    {
+      "n": "Devil's Footprints",
+      "t": "S",
+      "r": "Mythic",
+      "ro": "DPS · Fighter",
+      "e": "Fire",
+      "m": "fast 1.02 speed / spreads Burn",
+      "a": "All-Creation Devil",
+      "at": "S"
+    },
+    {
+      "n": "Tempest Slime",
+      "t": "S",
+      "r": "Mythic",
+      "ro": "DPS · Fighter",
+      "e": "Water",
+      "m": "AoE Slow Skill / lifesteal",
+      "a": "Demon Lord of the Tempest",
+      "at": "A"
+    },
+    {
+      "n": "Wind Spirit Mage",
+      "t": "S",
+      "r": "Mythic",
+      "ro": "DPS · Ranged",
+      "e": "Nature",
+      "m": "team +30% ATK SPD at wave start / AoE Slow",
+      "a": "Spirit Saint",
+      "at": "S"
+    },
+    {
+      "n": "Phantom Knight",
+      "t": "S",
+      "r": "Mythic",
+      "ro": "Tank",
+      "e": "Light",
+      "m": "draws aggro / 30% DMG Reduct",
+      "a": "Thousand Blades Knight",
+      "at": "S"
+    },
+    {
+      "n": "Pure-White Devil",
+      "t": "S",
+      "r": "Mythic",
+      "ro": "Tank",
+      "e": "Dark",
+      "m": "30% HP self-shield / 15% HP barrier for allies",
+      "a": "Guardian Overseer",
+      "at": "S"
+    },
+    {
+      "n": "Golden Gangstar",
+      "t": "S",
+      "r": "Legendary",
+      "ro": "Healer",
+      "e": "Nature",
+      "m": "revives first fallen ally each wave",
+      "a": "Requiem Gangstar",
+      "at": "S"
+    },
+    {
+      "n": "Silver Princess",
+      "t": "S",
+      "r": "Legendary",
+      "ro": "Healer",
+      "e": "Light",
+      "m": "heals cleanse debuffs / +15% healing",
+      "a": "Goddess of Light",
+      "at": "S"
+    },
+    {
+      "n": "White Hawk",
+      "t": "S",
+      "r": "Mythic",
+      "ro": "Support",
+      "e": "Dark",
+      "m": "team +10% ATK / Skill gives 30% Haste & 25% Might",
+      "a": "Wing of Darkness",
+      "at": "S"
+    },
+    {
+      "n": "Stone World Scientist",
+      "t": "S",
+      "r": "Legendary",
+      "ro": "Support",
+      "e": "Nature",
+      "m": "AoE 20% Armor Break + team 20% Might",
+      "a": "Chief of the Kingdom of Science",
+      "at": "S"
+    },
+    {
+      "n": "Anti-Magic Swordsman",
+      "t": "A",
+      "r": "Mythic",
+      "ro": "DPS · Fighter",
+      "e": "Dark",
+      "m": "AoE Skill that Seals the front enemy",
+      "a": "Devil Union",
+      "at": "A"
+    },
+    {
+      "n": "Black Swordsman",
+      "t": "A",
+      "r": "Mythic",
+      "ro": "DPS · Fighter",
+      "e": "Dark",
+      "m": "AoE Bleed / +40% ATK below half HP",
+      "a": "Beast of Darkness",
+      "at": "A"
+    },
+    {
+      "n": "Hero Hunter",
+      "t": "A",
+      "r": "Mythic",
+      "ro": "DPS · Fighter",
+      "e": "Light",
+      "m": "ATK ramps +3% per hit up to 30%",
+      "a": "Cosmic Fear Monster",
+      "at": "S"
+    },
+    {
+      "n": "Lion of Pride",
+      "t": "A",
+      "r": "Mythic",
+      "ro": "DPS · Ranged",
+      "e": "Fire",
+      "m": "AoE Burn / ATK ramps up to +40% per wave",
+      "a": "The One",
+      "at": "A"
+    },
+    {
+      "n": "Masked Flame Swordswoman",
+      "t": "A",
+      "r": "Mythic",
+      "ro": "DPS · Fighter",
+      "e": "Fire",
+      "m": "AoE Burn / +15% vs Burning",
+      "a": "Conqueror of Flames",
+      "at": "S"
+    },
+    {
+      "n": "Sorcerer King",
+      "t": "A",
+      "r": "Mythic",
+      "ro": "DPS · Ranged",
+      "e": "Dark",
+      "m": "Wave start Weaken / Stuns front enemy",
+      "a": "Overlord of Death",
+      "at": "S"
+    },
+    {
+      "n": "Thorn Mage",
+      "t": "A",
+      "r": "Mythic",
+      "ro": "DPS · Fighter",
+      "e": "Nature",
+      "m": "AoE Bleed / reflects 20% damage taken",
+      "a": "Child of Thorns",
+      "at": "A"
+    },
+    {
+      "n": "Arch-Devil",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "DPS · Ranged",
+      "e": "Fire",
+      "m": "AoE Burn / on-hit Burn or Stun chance",
+      "a": "Demon Emperor",
+      "at": "A"
+    },
+    {
+      "n": "Crimson Witch",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "DPS · Ranged",
+      "e": "Fire",
+      "m": "+25% Skill damage AoE Burn nuke",
+      "a": "Archmage of Ruin",
+      "at": "S"
+    },
+    {
+      "n": "Cursed King",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "DPS · Ranged",
+      "e": "Dark",
+      "m": "every 5th hit deals 3% max HP (boss damage)",
+      "a": "King of Curses",
+      "at": "A"
+    },
+    {
+      "n": "Gilded Vampire",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "DPS · Ranged",
+      "e": "Dark",
+      "m": "AoE Freeze Skill / lifesteal",
+      "a": "Gilded Tyrant",
+      "at": "A"
+    },
+    {
+      "n": "Light Admiral",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "DPS · Ranged",
+      "e": "Light",
+      "m": "very fast 1.06 ATK SPD / AoE Skill",
+      "a": "Radiant Admiral",
+      "at": "A"
+    },
+    {
+      "n": "Red Gunslinger",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "DPS · Ranged",
+      "e": "Light",
+      "m": "on-hit Weaken / AoE barrage"
+    },
+    {
+      "n": "Red-Haired Captain",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "DPS · Fighter",
+      "e": "Light",
+      "m": "Wave start enemy -20% damage / AoE Freeze",
+      "a": "Haki Emperor",
+      "at": "A"
+    },
+    {
+      "n": "Snap Flame",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "DPS · Ranged",
+      "e": "Fire",
+      "m": "40% on-hit Burn / AoE Skill",
+      "a": "Inferno Colonel",
+      "at": "A"
+    },
+    {
+      "n": "Spiky Martial Artist",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "DPS · Fighter",
+      "e": "Light",
+      "m": "survives first lethal hit with +30% Might",
+      "a": "Golden Warrior",
+      "at": "A"
+    },
+    {
+      "n": "White Wolf",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "DPS · Ranged",
+      "e": "Dark",
+      "m": "every 5th hit hits all enemies",
+      "a": "Twin Wolf Lord",
+      "at": "A"
+    },
+    {
+      "n": "Dragon Saint",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "Tank",
+      "e": "Water",
+      "m": "AoE Stun Skill / 25% DMG Reduct",
+      "a": "Libra Gold Saint",
+      "at": "A"
+    },
+    {
+      "n": "Shield Hero",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "Tank",
+      "e": "Dark",
+      "m": "taunt / 30% DMG Reduct",
+      "a": "Wrath Shield Hero",
+      "at": "A"
+    },
+    {
+      "n": "Braided Captain",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "Healer",
+      "e": "Water",
+      "m": "+25% healing / team Regen",
+      "a": "Bankai Captain",
+      "at": "A"
+    },
+    {
+      "n": "Hairpin Healer",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "Healer",
+      "e": "Light",
+      "m": "12% HP shield on every ally at wave start",
+      "a": "Rejection Princess",
+      "at": "S"
+    },
+    {
+      "n": "Cleaver Doctor",
+      "t": "A",
+      "r": "Epic",
+      "ro": "Healer",
+      "e": "Nature",
+      "m": "emergency 30% heal for allies under 25% HP"
+    },
+    {
+      "n": "Seal Mage",
+      "t": "A",
+      "r": "Epic",
+      "ro": "Healer",
+      "e": "Light",
+      "m": "team heal that also Seals enemies"
+    },
+    {
+      "n": "Sky Dragon Slayer",
+      "t": "A",
+      "r": "Epic",
+      "ro": "Healer",
+      "e": "Nature",
+      "m": "team heal + 25% Haste"
+    },
+    {
+      "n": "Surgeon Pirate",
+      "t": "A",
+      "r": "Epic",
+      "ro": "Healer",
+      "e": "Dark",
+      "m": "team cleanse + heal Skill"
+    },
+    {
+      "n": "Sleigh Beggy",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "Support",
+      "e": "Nature",
+      "m": "Wave start 10% shield / team heal + 25% Might",
+      "a": "Dragon's Curse",
+      "at": "S"
+    },
+    {
+      "n": "Water Goddess",
+      "t": "A",
+      "r": "Legendary",
+      "ro": "Support",
+      "e": "Water",
+      "m": "team Guard / cleanses ailments",
+      "a": "Goddess of the Sacred Flood",
+      "at": "S"
+    },
+    {
+      "n": "Shadow Hunter",
+      "t": "B",
+      "r": "Mythic",
+      "ro": "DPS · Fighter",
+      "e": "Dark",
+      "m": "first kill each wave fights for you",
+      "a": "Shadow Monarch",
+      "at": "B"
+    },
+    {
+      "n": "Bald Hero",
+      "t": "B",
+      "r": "Legendary",
+      "ro": "DPS · Fighter",
+      "e": "Light",
+      "m": "executes non-Boss under 20% HP",
+      "a": "Serious Hero",
+      "at": "A"
+    },
+    {
+      "n": "Blindfold Sorcerer",
+      "t": "B",
+      "r": "Legendary",
+      "ro": "DPS · Ranged",
+      "e": "Light",
+      "m": "20% dodge / Single-target nuke",
+      "a": "Limitless Sorcerer",
+      "at": "A"
+    },
+    {
+      "n": "Lightning Avenger",
+      "t": "B",
+      "r": "Legendary",
+      "ro": "DPS · Fighter",
+      "e": "Fire",
+      "m": "Single-target finisher / crit & dodge",
+      "a": "Eternal Eye Avenger",
+      "at": "B"
+    },
+    {
+      "n": "Orange Ninja",
+      "t": "B",
+      "r": "Legendary",
+      "ro": "DPS · Fighter",
+      "e": "Nature",
+      "m": "every hit echoes for +35%",
+      "a": "Nine-Tails Sage",
+      "at": "A"
+    },
+    {
+      "n": "Rubber Pirate",
+      "t": "B",
+      "r": "Legendary",
+      "ro": "DPS · Fighter",
+      "e": "Light",
+      "m": "20% DMG Reduct / AoE Skill",
+      "a": "Sun God Pirate",
+      "at": "B"
+    },
+    {
+      "n": "True Vampire",
+      "t": "B",
+      "r": "Legendary",
+      "ro": "DPS · Fighter",
+      "e": "Dark",
+      "m": "lifesteal / on-hit Bleed",
+      "a": "Bloody Valkyrie",
+      "at": "B"
+    },
+    {
+      "n": "Azure Archer",
+      "t": "B",
+      "r": "Epic",
+      "ro": "DPS · Ranged",
+      "e": "Light",
+      "m": "+20% energy gain / AoE Skill"
+    },
+    {
+      "n": "Clay Bomber",
+      "t": "B",
+      "r": "Epic",
+      "ro": "DPS · Ranged",
+      "e": "Nature",
+      "m": "Splash basic hits / explodes on defeat"
+    },
+    {
+      "n": "Crow Ninja",
+      "t": "B",
+      "r": "Epic",
+      "ro": "DPS · Ranged",
+      "e": "Dark",
+      "m": "15% on-hit Stun / AoE Skill"
+    },
+    {
+      "n": "Flame Pirate",
+      "t": "B",
+      "r": "Epic",
+      "ro": "DPS · Ranged",
+      "e": "Fire",
+      "m": "15% dodge / on-hit Burn"
+    },
+    {
+      "n": "Frost Maiden",
+      "t": "B",
+      "r": "Epic",
+      "ro": "DPS · Ranged",
+      "e": "Water",
+      "m": "AoE Freeze / on-hit Slow"
+    },
+    {
+      "n": "Masked Ninja",
+      "t": "B",
+      "r": "Epic",
+      "ro": "DPS · Fighter",
+      "e": "Light",
+      "m": "gains energy when enemies cast"
+    },
+    {
+      "n": "Orange Reaper",
+      "t": "B",
+      "r": "Epic",
+      "ro": "DPS · Fighter",
+      "e": "Dark",
+      "m": "+15% ATK SPD / AoE Skill"
+    },
+    {
+      "n": "Proud Prince",
+      "t": "B",
+      "r": "Epic",
+      "ro": "DPS · Ranged",
+      "e": "Dark",
+      "m": "+20% vs Boss/Elite"
+    },
+    {
+      "n": "Scout Captain",
+      "t": "B",
+      "r": "Epic",
+      "ro": "DPS · Fighter",
+      "e": "Nature",
+      "m": "25% base crit / AoE Skill"
+    },
+    {
+      "n": "Silver Assassin",
+      "t": "B",
+      "r": "Epic",
+      "ro": "DPS · Fighter",
+      "e": "Light",
+      "m": "on-hit Stun chance"
+    },
+    {
+      "n": "Spirit Finger",
+      "t": "B",
+      "r": "Epic",
+      "ro": "DPS · Ranged",
+      "e": "Dark",
+      "m": "every 5th hit +120% ATK"
+    },
+    {
+      "n": "Teal Sniper",
+      "t": "B",
+      "r": "Epic",
+      "ro": "DPS · Ranged",
+      "e": "Light",
+      "m": "20% crit / AoE pierce Skill"
+    },
+    {
+      "n": "Three-Sword Swordsman",
+      "t": "B",
+      "r": "Epic",
+      "ro": "DPS · Fighter",
+      "e": "Dark",
+      "m": "every 3rd hit +50% and Bleed"
+    },
+    {
+      "n": "Tide Witch",
+      "t": "B",
+      "r": "Rare",
+      "ro": "DPS · Ranged",
+      "e": "Water",
+      "m": "team heal + AoE damage"
+    },
+    {
+      "n": "Ghost Warlord",
+      "t": "B",
+      "r": "Legendary",
+      "ro": "Tank",
+      "e": "Dark",
+      "m": "20% DMG Reduct / reflects 10%",
+      "a": "Six Paths Warlord",
+      "at": "A"
+    },
+    {
+      "n": "Crusader Knight",
+      "t": "B",
+      "r": "Epic",
+      "ro": "Tank",
+      "e": "Light",
+      "m": "Taunt after Skill / ATK ramps when hit"
+    },
+    {
+      "n": "Scout Rebel",
+      "t": "B",
+      "r": "Epic",
+      "ro": "Tank",
+      "e": "Nature",
+      "m": "regenerates below half HP"
+    },
+    {
+      "n": "Cherry Blossom Medic",
+      "t": "B",
+      "r": "Epic",
+      "ro": "Healer",
+      "e": "Nature",
+      "m": "+20% healing / heals on normals"
+    },
+    {
+      "n": "Diamond Pompadour",
+      "t": "B",
+      "r": "Epic",
+      "ro": "Healer",
+      "e": "Light",
+      "m": "+20% healing / cannot heal himself"
+    },
+    {
+      "n": "Gem Hunter Master",
+      "t": "B",
+      "r": "Epic",
+      "ro": "Healer",
+      "e": "Nature",
+      "m": "team heal + Regen"
+    },
+    {
+      "n": "Reindeer Doctor",
+      "t": "B",
+      "r": "Epic",
+      "ro": "Healer",
+      "e": "Nature",
+      "m": "on-hit Armor Break chance"
+    },
+    {
+      "n": "Butterfly Swordswoman",
+      "t": "B",
+      "r": "Rare",
+      "ro": "Healer",
+      "e": "Nature",
+      "m": "40% on-hit Poison / team heal"
+    },
+    {
+      "n": "Flower Mage",
+      "t": "B",
+      "r": "Rare",
+      "ro": "Healer",
+      "e": "Nature",
+      "m": "heal-over-time aura"
+    },
+    {
+      "n": "Flame Pillar",
+      "t": "C",
+      "r": "Epic",
+      "ro": "DPS · Fighter",
+      "e": "Fire",
+      "m": "+30% ATK below half HP"
+    },
+    {
+      "n": "Goblin Hunter",
+      "t": "C",
+      "r": "Epic",
+      "ro": "DPS · Fighter",
+      "e": "Water",
+      "m": "strong first hit / Bleed Skill"
+    },
+    {
+      "n": "Rocket Punk",
+      "t": "C",
+      "r": "Epic",
+      "ro": "DPS · Ranged",
+      "e": "Water",
+      "m": "Haste after kills / slow base speed"
+    },
+    {
+      "n": "Black Leg Cook",
+      "t": "C",
+      "r": "Rare",
+      "ro": "DPS · Fighter",
+      "e": "Fire",
+      "m": "short on-hit Burn"
+    },
+    {
+      "n": "Boar Swordsman",
+      "t": "C",
+      "r": "Rare",
+      "ro": "DPS · Fighter",
+      "e": "Nature",
+      "m": "Splash basic hits / AoE Skill"
+    },
+    {
+      "n": "Checker Gunner",
+      "t": "C",
+      "r": "Rare",
+      "ro": "DPS · Ranged",
+      "e": "Fire",
+      "m": "every 6th hit +80% ATK"
+    },
+    {
+      "n": "Checkered Swordsman",
+      "t": "C",
+      "r": "Rare",
+      "ro": "DPS · Fighter",
+      "e": "Fire",
+      "m": "+20% vs enemies under half HP"
+    },
+    {
+      "n": "Goggle Slinger",
+      "t": "C",
+      "r": "Rare",
+      "ro": "DPS · Ranged",
+      "e": "Nature",
+      "m": "20% on-hit Blind"
+    },
+    {
+      "n": "Golden Marksman",
+      "t": "C",
+      "r": "Rare",
+      "ro": "DPS · Ranged",
+      "e": "Fire",
+      "m": "+10% crit / AoE Skill"
+    },
+    {
+      "n": "Jungle Boy",
+      "t": "C",
+      "r": "Rare",
+      "ro": "DPS · Fighter",
+      "e": "Nature",
+      "m": "every 4th hit +100% ATK"
+    },
+    {
+      "n": "Pink Brawler",
+      "t": "C",
+      "r": "Rare",
+      "ro": "DPS · Fighter",
+      "e": "Dark",
+      "m": "hits echo for +20%"
+    },
+    {
+      "n": "Scarlet Sharpshooter",
+      "t": "C",
+      "r": "Rare",
+      "ro": "DPS · Ranged",
+      "e": "Fire",
+      "m": "AoE Skill / short Burn chance"
+    },
+    {
+      "n": "Thunder Swordsman",
+      "t": "C",
+      "r": "Rare",
+      "ro": "DPS · Fighter",
+      "e": "Light",
+      "m": "+150% first attack each wave"
+    },
+    {
+      "n": "Sand Ninja",
+      "t": "C",
+      "r": "Rare",
+      "ro": "Tank",
+      "e": "Nature",
+      "m": "20% HP shield at wave start"
+    },
+    {
+      "n": "Bamboo Demon Girl",
+      "t": "C",
+      "r": "Rare",
+      "ro": "Healer",
+      "e": "Fire",
+      "m": "self-regen / Burn chance"
+    },
+    {
+      "n": "Namekian Healer",
+      "t": "C",
+      "r": "Rare",
+      "ro": "Healer",
+      "e": "Water",
+      "m": "Entry team heal"
+    },
+    {
+      "n": "Reverse Cursed Doctor",
+      "t": "C",
+      "r": "Rare",
+      "ro": "Healer",
+      "e": "Light",
+      "m": "Entry team heal"
+    },
+    {
+      "n": "Twilight Nun",
+      "t": "C",
+      "r": "Rare",
+      "ro": "Healer",
+      "e": "Light",
+      "m": "Entry team heal"
+    }
+  ],
+  "pets": [
+    {
+      "n": "Wish Dragon",
+      "t": "S",
+      "ro": "Support",
+      "m": "Top endgame team support pet"
+    },
+    {
+      "n": "Ten-Tails",
+      "t": "S",
+      "ro": "Attack",
+      "m": "Top endgame attack scaling pet"
+    },
+    {
+      "n": "Cursed Queen",
+      "t": "A",
+      "ro": "Attack",
+      "m": "Strong sub-meta attack multiplier"
+    },
+    {
+      "n": "Five-Tail Horse",
+      "t": "B",
+      "ro": "Support",
+      "m": "Mid-game team support companion"
+    },
+    {
+      "n": "Wheel Guardian",
+      "t": "B",
+      "ro": "Attack",
+      "m": "Mid-game offensive boost"
+    },
+    {
+      "n": "Two-Tail Cat",
+      "t": "B",
+      "ro": "Attack",
+      "m": "Mid-game attack companion"
+    },
+    {
+      "n": "Eight-Tail Ox",
+      "t": "B",
+      "ro": "Attack",
+      "m": "Mid-game attack companion"
+    },
+    {
+      "n": "Nine-Tail Chakra Fox",
+      "t": "B",
+      "ro": "Attack",
+      "m": "Mid-game chakra attack boost"
+    },
+    {
+      "n": "Monkey King",
+      "t": "B",
+      "ro": "Attack",
+      "m": "Mid-game attack companion"
+    },
+    {
+      "n": "Four-Tail Ape",
+      "t": "C",
+      "ro": "Attack · Boss",
+      "m": "Early Boss-oriented attack pet"
+    },
+    {
+      "n": "Seven-Tail Beetle",
+      "t": "C",
+      "ro": "Support",
+      "m": "Early support companion"
+    },
+    {
+      "n": "Six-Tail Slug",
+      "t": "C",
+      "ro": "Support",
+      "m": "Early support companion"
+    },
+    {
+      "n": "Sky Cat",
+      "t": "C",
+      "ro": "Support",
+      "m": "Starter support pet"
+    },
+    {
+      "n": "One-Tail Tanuki",
+      "t": "C",
+      "ro": "Defense",
+      "m": "Early defensive pet"
+    },
+    {
+      "n": "Three-Tail Turtle",
+      "t": "C",
+      "ro": "Defense",
+      "m": "Early defensive pet"
+    },
+    {
+      "n": "Boss Toad",
+      "t": "D",
+      "ro": "Defense",
+      "m": "Basic starter defense pet"
+    },
+    {
+      "n": "Pilot Duck",
+      "t": "D",
+      "ro": "Attack",
+      "m": "Basic starter attack pet"
+    },
+    {
+      "n": "Sage Cat",
+      "t": "D",
+      "ro": "Support",
+      "m": "Basic starter support pet"
+    }
+  ]
+}
